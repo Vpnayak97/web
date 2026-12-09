@@ -1,0 +1,21 @@
+<html> 
+<body> 
+<h1 Style="text-align:center;">My First Web Page</h1> 
+<p><marquee>Basic HTML Tags</marquee></p> 
+<h1>Hi</h1> 
+<h2>Hi</h2> 
+<h3>Hi</h3> 
+<h4>Hi</h4> 
+<h5>Hi</h5> 
+<h6>Hi</h6> 
+<hr> 
+<p>I am Srishti Nayak.<br>Currently studying in <b><u>3rd year of CSE Engineering</u></b> 
+in SMVITM.</p> 
+<h6><blockquote>Cite="//https:google.com"</blockquote></h6> 
+<pre> 
+This is ridi 
+culous. 
+</pre> 
+<p>a<sub>x</sub> & b<sup>x-1</sup></p> 
+</body> 
+</html> 
